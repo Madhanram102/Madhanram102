@@ -1,120 +1,97 @@
-<h1 align="center">Hi 👋, I'm Madhanram M</h1>
-<h3 align="center">🎯 Backend & Infrastructure Engineer | AI/ML Enthusiast | ECE Student</h3>
+<div align="center">
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=00D9FF&center=true&vCenter=true&width=500&lines=Backend+Developer;AI+%26+ML+Enthusiast;Java+%7C+SQL+%7C+REST+APIs;Always+Learning+Something+New" alt="Typing SVG" />
-</p>
+  <!-- Animated Typing Header -->
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=F78166¢er=true&vCenter=true&width=750&lines=Hi+%F0%9F%91%8B%2C+I'm+Madhanram+M;Backend+%26+Infrastructure+Engineer;AI%2FML+%26+Data+Science+Enthusiast;Robotics+%26+IoT+Trainee+%40+SkyPark+iTech" alt="Typing SVG" />
 
----
+  <p>
+    <img src="https://komarev.com/ghpvc/?username=Madhanram102&label=Profile%20views&color=f78166&style=flat-square" alt="Profile views" />
+  </p>
 
-### 📌 About Me
+  <!-- Chat-Style Live Intro SVG -->
+  <img src="./about-me.svg" alt="About Madhanram M — live intro" width="100%" />
 
-- 🔭 B.E. Electronics & Communication Engineering @ **V.S.B Engineering College, Karur** (2023 – 2027)
-- 🌱 Exploring **AI, Deep Learning, NLP & Data Science** through certifications and virtual internships
-- 💼 Robotics & IoT Trainee @ **SkyPark iTech**
-- ⚙️ Building **data-driven backend systems** and database-backed applications
-- 🎯 Goal: Grow as a Backend/Infrastructure Engineer solving real-world problems
-- 📍 Based in Rameswaram, Tamil Nadu, India
+</div>
 
----
+<br/>
 
-### 🚀 Tech Stack
+<!-- Tech Stack Section -->
+<div align="center">
+  <h3>🚀 Tech Stack & Tools</h3>
+  <img src="https://skillicons.dev/icons?i=java,mysql,python,pytorch,tensorflow,git,github,linux,vscode,postman&theme=dark" alt="Tech Stack" />
+</div>
 
-**Languages**
-<p>
-<img src="https://skillicons.dev/icons?i=java" height="40"/>
-<img src="https://skillicons.dev/icons?i=mysql" height="40"/>
-</p>
+<br/>
 
-**Backend & Data**
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs" height="40"/>
-<img src="https://skillicons.dev/icons?i=mysql" height="40"/>
-</p>
+<!-- GitHub Stats & Most Used Languages -->
+<div align="center">
+  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=Madhanram102&show_icons=true&theme=github_dark&include_all_commits=true&count_private=true&hide_border=true&title_color=f78166&icon_color=f78166" alt="GitHub Stats" />
+  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Madhanram102&layout=compact&theme=github_dark&hide_border=true&title_color=f78166" alt="Top Languages" />
+</div>
 
-**AI / ML**
-<p>
-<img src="https://skillicons.dev/icons?i=tensorflow" height="40"/>
-<img src="https://skillicons.dev/icons?i=python" height="40"/>
-</p>
+<!-- GitHub Contribution Streak -->
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=Madhanram102&theme=github-dark-blue&hide_border=true&ring=f78166&fire=f78166&currStreakLabel=f78166" alt="GitHub Streak" />
+</div>
 
-**Embedded Systems**
-<p>
-<img src="https://skillicons.dev/icons?i=arduino" height="40"/>
-<img src="https://skillicons.dev/icons?i=raspberrypi" height="40"/>
-</p>
+<br/>
 
-**Tools**
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode" height="40"/>
-</p>
+<!-- Contribution Snake / Tetris Animation -->
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" alt="Contribution Animation" />
+</div>
 
----
+<br/>
 
-### 🏆 Featured Projects
+### 📂 Complete Profile Dossier (Click Any Section to Expand)
+
+<details open>
+<summary><b>🏆 Featured Projects</b></summary>
+<br/>
 
 | Project | Description |
-|---|---|
-| 💰 **ExpenseIQ — Smart Expense Tracker** | Full-stack expense tracker using Java Servlets + JSP, session auth, CRUD ops, category-wise filtering on MySQL. MVC architecture + PreparedStatement for SQL injection protection |
-| ⚡ **Footstep Power Generation System** | Piezoelectric energy-harvesting prototype converting footstep mechanical energy into electrical power for low-power IoT applications |
+| :--- | :--- |
+| 💰 **ExpenseIQ — Smart Expense Tracker** | Full-stack expense tracker using Java Servlets + JSP, session auth, CRUD ops, category-wise filtering on MySQL. MVC architecture + PreparedStatement for SQL injection protection. |
+| ⚡ **Footstep Power Generation System** | Piezoelectric energy-harvesting prototype converting footstep mechanical energy into electrical power for low-power IoT applications. |
 
----
+</details>
 
-### 📊 GitHub Stats
+<details>
+<summary><b>💼 Experience & Internships</b></summary>
+<br/>
 
-<p align="center">
-<img src="https://github-readme-stats-sigma-five.vercel.app/api?username=Madhanram102&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" width="48%" />
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Madhanram102&theme=tokyonight&hide_border=true" width="48%" />
-</p>
+* **Robotics & IoT Trainee** — **SkyPark iTech**
+  * Working on embedded systems, IoT hardware integration, and automation workflows.
+* **AI, Deep Learning, NLP & Data Science**
+  * Exploring practical machine learning models, natural language processing, and data pipelines through virtual internships and certifications.
 
-<p align="center">
-<img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Madhanram102&layout=compact&theme=tokyonight&hide_border=true" width="48%"/>
-</p>
+</details>
 
----
+<details>
+<summary><b>🎓 Education & Certifications</b></summary>
+<br/>
 
-<!--
-### 🏆 GitHub Trophies
+* **B.E. Electronics & Communication Engineering (ECE)** — **V.S.B Engineering College, Karur** *(2023 – 2027)*
+* **Base Location:** Rameswaram, Tamil Nadu, India 📍
+* **Certifications:**
+  * 🥇 Advanced Diploma in Python Programming (ADPP) — Distinction (Grade: A)
+  * 🤖 AI Domain Virtual Internship — Infosys Springboard
+  * ☁️ Salesforce CRM & Cloud Platform Fundamentals — SimpliLearn
+  * 📊 Fundamentals of Machine Learning and AI — AWS Training & Certification
+  * 🔐 Cybersecurity Course Completion — Cisco
 
-<p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=Madhanram102&theme=tokyonight&no-frame=true&row=1&column=7" />
-</p>
+</details>
 
----
--->
+<br/>
 
-### 📈 Contribution Graph
+<!-- Social Links -->
+<div align="center">
+  <a href="https://github.com/Madhanram102">
+    <img src="https://img.shields.io/badge/GitHub-Madhanram102-181717?style=for-the-badge&logo=github" alt="GitHub" />
+  </a>
+</div>
 
-<p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Madhanram102&theme=tokyo-night&hide_border=true" />
-</p>
+<br/>
 
----
-
-### 🎓 Achievements & Certifications
-
-- 🥇 Advanced Diploma in Python Programming (ADPP) — Distinction (Grade: A)
-- 🤖 AI Domain Virtual Internship — Infosys Springboard
-- ☁️ Salesforce CRM & Cloud Platform Fundamentals — SimpliLearn
-- 📊 Fundamentals of Machine Learning and AI — AWS Training & Certification
-- 🔐 Cybersecurity Course Completion — Cisco
-
----
-
-### 🌐 Connect with Me
-
-<p align="center">
-  <a href="https://linkedin.com/in/madhanram-m-1776a7379"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-  <a href="mailto:madhanramrmm@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
-  <a href="https://github.com/Madhanram102"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"></a>
-</p>
-
----
-
-### 💡 Quote
-
-> "Code. Learn. Build. Repeat. 🚀"
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Madhanram102&style=flat&color=blue" alt="Profile views" />
-</p>
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100§ion=footer" width="100%" />
+</div>
