@@ -1,7 +1,7 @@
 <div align="center">
 
   <!-- Animated Typing Header -->
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=F78166¢er=true&vCenter=true&width=850&lines=Hi+I'm+Madhanram+M;Backend+%26+Infrastructure+Engineer;AI%2FML+%26+Data+Science+Enthusiast;Robotics+%26+IoT+Trainee+%40+SkyPark+iTech" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=F78166&center=true&vCenter=true&width=850&lines=Hi+I'm+Madhanram+M;Backend+%26+ECE+Systems+Engineer;Embedded%2C+IoT+%26+Robotics+Builder;Robotics+%26+IoT+Trainee+%40+SkyPark+iTech" alt="Typing SVG" />
 
   <p>
     <img src="https://komarev.com/ghpvc/?username=Madhanram102&label=PROFILE%20VIEWS&color=f78166&style=flat-square" alt="Profile views" />
@@ -14,10 +14,19 @@
 
 <br/>
 
-<!-- Tech Stack -->
+<!-- Tech Stack Separated by Domain -->
 <div align="center">
-  <h3>🚀 Tech Stack & Tools</h3>
-  <img src="https://skillicons.dev/icons?i=java,mysql,python,pytorch,tensorflow,git,github,linux,vscode,postman&theme=dark" alt="Tech Stack" />
+  <h3>💻 Programming Languages & Web Tools</h3>
+  <img src="https://skillicons.dev/icons?i=java,c,cpp,html,css,js,mysql,git,github,vscode,idea&theme=dark" alt="Programming Languages and Web Tools" />
+  <br/><br/>
+
+  <h3>⚡ ECE Core & Embedded Systems</h3>
+  <img src="https://skillicons.dev/icons?i=arduino,matlab,raspberrypi,linux&theme=dark" alt="ECE Core and Embedded Icons" />
+  <br/>
+  <img src="https://img.shields.io/badge/Embedded%20C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="Embedded C" />
+  <img src="https://img.shields.io/badge/Verilog%20%2F%20HDL-00599C?style=for-the-badge&logo=ieee&logoColor=white" alt="Verilog / HDL" />
+  <img src="https://img.shields.io/badge/KiCad-314CB0?style=for-the-badge&logo=kicad&logoColor=white" alt="KiCad" />
+  <img src="https://img.shields.io/badge/IoT%20%26%20Sensors-00979D?style=for-the-badge&logo=arduino&logoColor=white" alt="IoT & Sensors" />
 </div>
 
 <br/>
