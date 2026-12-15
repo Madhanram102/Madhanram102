@@ -1,3 +1,10 @@
 {
-  "badges": []
+  "badges": [
+    {
+      "name": "Badge Name",
+      "issuer": "Issuer Name",
+      "issued": "Month Year",
+      "url": "https://www.credly.com/badges/..."
+    }
+  ]
 }
