@@ -1,80 +1,27 @@
-<div align="center">
+<svg fill="none" viewBox="0 0 800 320" width="800" height="320" xmlns="http://www.w3.org/2000/svg">
+  <rect width="798" height="318" x="1" y="1" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="1.5" />
+  <rect width="798" height="50" x="1" y="1" rx="14" fill="#161b22" />
+  <rect width="798" height="15" x="1" y="36" fill="#161b22" />
+  
+  <circle cx="28" cy="26" r="12" fill="#238636" />
+  <text x="23" y="31" font-family="sans-serif" font-weight="bold" font-size="13" fill="#ffffff">M</text>
+  <text x="50" y="23" font-family="sans-serif" font-weight="600" font-size="15" fill="#f0f6fc">Madhanram M</text>
+  <circle cx="53" cy="36" r="3.5" fill="#3fb950" />
+  <text x="62" y="39" font-family="monospace" font-size="11" fill="#3fb950">online · usually replies in a commit</text>
+  <text x="730" y="30" font-family="monospace" font-size="10" fill="#8b949e">ABOUT ME</text>
 
-  <!-- Animated Typing Header -->
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=F78166¢er=true&vCenter=true&width=750&lines=Hi+%F0%9F%91%8B%2C+I'm+Madhanram+M;Backend+%26+Infrastructure+Engineer;AI%2FML+%26+Data+Science+Enthusiast;Robotics+%26+IoT+Trainee+%40+SkyPark+iTech" alt="Typing SVG" />
+  <rect x="24" y="66" width="145" height="32" rx="14" fill="#21262d" />
+  <text x="38" y="86" font-family="sans-serif" font-weight="500" font-size="13" fill="#e6edf3">Hey! Quick intro?</text>
+  <rect x="330" y="104" width="446" height="32" rx="14" fill="#f78166" />
+  <text x="346" y="124" font-family="sans-serif" font-weight="600" font-size="13" fill="#0d1117">Hi, I'm Madhanram — Backend &amp; Infrastructure Engineer | ECE Student</text>
 
-  <p>
-    <img src="https://komarev.com/ghpvc/?username=Madhanram102&label=Profile%20views&color=f78166&style=flat-square" alt="Profile views" />
-  </p>
+  <rect x="24" y="146" width="150" height="32" rx="14" fill="#21262d" />
+  <text x="38" y="166" font-family="sans-serif" font-weight="500" font-size="13" fill="#e6edf3">What do you build?</text>
+  <rect x="345" y="184" width="431" height="32" rx="14" fill="#f78166" />
+  <text x="360" y="204" font-family="sans-serif" font-weight="600" font-size="13" fill="#0d1117">Data-driven backend systems, database apps &amp; AI/ML solutions.</text>
 
-  <!-- Chat-Style Live Intro SVG -->
-  <img src="./about-me.svg" alt="About Madhanram M — live intro" width="100%" />
-
-</div>
-
-<br/>
-
-<!-- Tech Stack Section -->
-<div align="center">
-  <h3>🚀 Tech Stack & Tools</h3>
-  <img src="https://skillicons.dev/icons?i=java,mysql,python,pytorch,tensorflow,git,github,linux,vscode,postman&theme=dark" alt="Tech Stack" />
-</div>
-
-<br/>
-
-<!-- GitHub Stats & Most Used Languages -->
-<div align="center">
-  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=Madhanram102&show_icons=true&theme=github_dark&include_all_commits=true&count_private=true&hide_border=true&title_color=f78166&icon_color=f78166" alt="GitHub Stats" />
-  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Madhanram102&layout=compact&theme=github_dark&hide_border=true&title_color=f78166" alt="Top Languages" />
-</div>
-
-<!-- GitHub Contribution Streak -->
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=Madhanram102&theme=github-dark-blue&hide_border=true&ring=f78166&fire=f78166&currStreakLabel=f78166" alt="GitHub Streak" />
-</div>
-
-<br/>
-
-<!-- Contribution Snake / Tetris Animation -->
-<div align="center">
-  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" alt="Contribution Animation" />
-</div>
-
-<br/>
-
-### 📂 Complete Career Dossier & Profile Details (Click Any Section to Expand)
-
-<details>
-<summary><b>💼 Experience & Internships</b></summary>
-<br/>
-
-* **Robotics & IoT Trainee** — **SkyPark iTech**
-  * Working on embedded systems, IoT hardware integration, and automation workflows.
-* **AI, Deep Learning, NLP & Data Science**
-  * Exploring practical machine learning models, natural language processing, and data pipelines through virtual internships and certifications.
-
-</details>
-
-<details>
-<summary><b>🎓 Education</b></summary>
-<br/>
-
-* **B.E. Electronics & Communication Engineering (ECE)** — **V.S.B Engineering College, Karur** *(2023 – 2027)*
-* **Base Location:** Rameswaram, Tamil Nadu, India 📍
-
-</details>
-
-<details>
-<summary><b>🎯 Core Focus & Goals</b></summary>
-<br/>
-
-* Building scalable, **data-driven backend systems** and database-backed applications using **Java** and **MySQL**.
-* Growing as a **Backend & Infrastructure Engineer** solving real-world engineering problems.
-
-</details>
-
-<br/>
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100§ion=footer" width="100%" />
-</div>
+  <rect x="24" y="226" width="165" height="32" rx="14" fill="#21262d" />
+  <text x="38" y="246" font-family="sans-serif" font-weight="500" font-size="13" fill="#e6edf3">Tech you reach for?</text>
+  <rect x="375" y="264" width="401" height="32" rx="14" fill="#f78166" />
+  <text x="390" y="284" font-family="sans-serif" font-weight="600" font-size="13" fill="#0d1117">Java · MySQL · Python · Deep Learning · NLP · IoT &amp; Robotics</text>
+</svg>
